@@ -173,16 +173,15 @@ mixin tools-grid()
 
         +tool-card({
             href: '/tools/easy-house/',
-            soon: true,
             img: {src: '/assets/images/tools/easy-house/_linked/full-street-day.jpg', srcset: '/assets/images/tools/easy-house/_linked/full-street-day-800.jpg 800w, /assets/images/tools/easy-house/_linked/full-street-day.jpg 1600w', w: 1600, h: 1067, alt: 'A street of houses built with Easy House'},
-            badge: 'Coming soon · free Lite first',
+            badge: 'Lite out now · full edition soon',
             title: 'Easy House — Procedural House Generator for Unity',
             text: 'Draw a footprint, get a finished house: roofs on any outline, real door and window openings, LODs and full C# source.',
             tags: ['Procedural Generation', 'Level Design', 'House Editor'],
             stats: [['13', 'house types, from Suburban to Tudor'], ['LOD0–2', 'plus texture atlas and lightmap UVs']],
-            note: 'The free Easy House Lite edition comes to the Asset Store first.',
+            note: 'Easy House Lite is out now, free on the Unity Asset Store.',
             actions: [
                 {cls: 'btn-primary', href: '/tools/easy-house/', label: 'See Easy House', an: 'easyhouse_card'},
-                {cls: 'btn-ghost', href: '/tools/easy-house/#lite', label: 'Free Lite edition →', an: 'easyhouse_card_lite'}
+                {cls: 'btn-ghost', href: 'https://assetstore.unity.com/packages/tools/modeling/easy-house-lite-430236', label: 'Get Lite free →', an: 'easyhouse_card_lite', ext: true}
             ]
         })
