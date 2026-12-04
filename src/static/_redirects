@@ -1,2 +1,11 @@
 /work/mydubrovnik /work/my-dubrovnik/ 301
 /work/mydubrovnik/ /work/my-dubrovnik/ 301
+
+# Short links for social bios and ads. Each one opens Google Play with a
+# referrer, so Play Console shows installs per source (Store analysis).
+/go/meowcuts     https://play.google.com/store/apps/details?id=com.maleric.MeowCuts&referrer=utm_source%3Dsite%26utm_medium%3Dshortlink%26utm_campaign%3Dshorts 302
+/go/meowcuts-tt  https://play.google.com/store/apps/details?id=com.maleric.MeowCuts&referrer=utm_source%3Dtiktok%26utm_medium%3Dbio%26utm_campaign%3Dshorts 302
+/go/meowcuts-yt  https://play.google.com/store/apps/details?id=com.maleric.MeowCuts&referrer=utm_source%3Dyoutube%26utm_medium%3Dbio%26utm_campaign%3Dshorts 302
+/go/meowcuts-ig  https://play.google.com/store/apps/details?id=com.maleric.MeowCuts&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dshorts 302
+/go/meowcuts-fb  https://play.google.com/store/apps/details?id=com.maleric.MeowCuts&referrer=utm_source%3Dfacebook%26utm_medium%3Dbio%26utm_campaign%3Dshorts 302
+/go/meowcuts-ad  https://play.google.com/store/apps/details?id=com.maleric.MeowCuts&referrer=utm_source%3Dmeta%26utm_medium%3Dpaid%26utm_campaign%3Dtest 302
