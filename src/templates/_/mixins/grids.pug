@@ -59,6 +59,21 @@ mixin services-grid(compact)
                 ],
                 proof: 'Lead roles on 3–20 person teams',
             },
+            {
+                slug: 'rl-environments',
+                title: 'Game & Physics RL Environments',
+                text: 'Gameplay and physics environments, tasks and automated graders for teams that train and evaluate AI agents.',
+                fit: 'Good fit: an AI lab or data team that needs game or physics tasks graded reliably.',
+                examples: [
+                    'Headless game environments',
+                    'Physics and gameplay graders',
+                    'Procedural task variation',
+                    'Reward-hacking guards',
+                    'Task pipelines and QA',
+                ],
+                proof: 'Built game and physics graders for AI agents',
+                link: '/services/rl-environments/',
+            },
         ]
     div(class="card-grid")
         each item in serviceItems
