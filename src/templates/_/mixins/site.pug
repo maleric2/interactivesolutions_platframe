@@ -5,7 +5,7 @@ mixin site-header({ home })
     //- targets are the full index pages on every page (including the homepage);
     //- homepage sections keep their own local CTAs. Active item derives from bodyId.
     -
-        const _navActiveMap = {about: 'about', work: 'work', 'case-light-film': 'work', 'case-hooked-on-math': 'work', 'case-my-dubrovnik': 'work', services: 'services', tools: 'tools', 'mesh-merge': 'tools', 'easy-house': 'tools', contact: 'contact', 'contact-success': 'contact'}
+        const _navActiveMap = {about: 'about', work: 'work', 'case-light-film': 'work', 'case-hooked-on-math': 'work', 'case-my-dubrovnik': 'work', services: 'services', 'rl-environments': 'services', tools: 'tools', 'mesh-merge': 'tools', 'easy-house': 'tools', contact: 'contact', 'contact-success': 'contact'}
         const _navActive = (typeof bodyId !== 'undefined' && _navActiveMap[bodyId]) ? _navActiveMap[bodyId] : null
     header(class="site-header" id="site-header")
         div(class="site-header-inner")
@@ -44,6 +44,8 @@ mixin service-card(item, compact)
                 each example in item.examples
                     li(class="example-item")= example
         p(class="card-proof")= item.proof
+        if item.link
+            a(class="card-link" href=item.link data-analytics=`service_${ item.slug }`) Learn more →
 
 mixin work-card(item)
     article(class="project-card" + (item.featured ? " project-card--featured" : ""))

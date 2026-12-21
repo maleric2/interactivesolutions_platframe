@@ -1,0 +1,86 @@
+extends ../../../_/body
+
+block context
+    - bodyId = 'rl-environments';
+    - bodyClass = 'page';
+    - isHome = false;
+    - pageTitle = 'Game & Physics RL Environments and Graders | Interactive Solutions';
+    - pageDescription = 'Game, gameplay and physics reinforcement-learning environments with robust automated graders, built by a senior Unity developer for AI labs and data teams.';
+    - pageCanonical = 'https://interactivesolutions.hr/services/rl-environments/';
+    - pageSchema = {"@context": "https://schema.org", "@type": "Service", "name": "Game & Physics RL Environments and Graders", "description": pageDescription, "url": pageCanonical, "provider": {"@type": "ProfessionalService", "name": "Interactive Solutions", "url": "https://interactivesolutions.hr/"}};
+
+block main
+
+    main(role="main" id="main")
+
+        section(class="page-hero")
+            div(class="page-hero-inner")
+                ul(class="breadcrumbs")
+                    li: a(href="/") Home
+                    li: a(href="/services/") Services
+                    li RL environments
+                h1 Game &amp; physics RL environments, with graders that hold up
+                p.
+                    Gameplay and physics environments, tasks and automated graders for teams that
+                    train and evaluate AI agents, built by a game developer with 10+ years in Unity.
+
+        section(class="page-section page-section--editorial")
+            div(class="section-inner")
+
+                dl(class="case-meta")
+                    div
+                        dt(class="case-meta-term") For
+                        dd(class="case-meta-value") AI labs, eval and data teams
+                    div
+                        dt(class="case-meta-term") Domains
+                        dd(class="case-meta-value") Gameplay · physics · 3D worlds · game-dev pipelines
+                    div
+                        dt(class="case-meta-term") Engines
+                        dd(class="case-meta-value") Unity · C# · headless builds · Python harnesses
+                    div
+                        dt(class="case-meta-term") Engagement
+                        dd(class="case-meta-value") Contract (B2B) · remote · EU time zone
+
+                div(class="prose")
+
+                    h2 What I build
+                    ul
+                        li Game and physics environments that run headless and in parallel, ready for containers.
+                        li Gameplay and game-development tasks with clear, checkable goals.
+                        li Automated graders: scripted playback, physics checks, state assertions and scoring rubrics.
+                        li Procedural task variation, so one environment yields many distinct tasks.
+                        li Pipelines that take a task from idea to validated, documented submission.
+
+                    h2 What makes a grader hold up
+                    p.
+                        Games and physics are a hard place for graders. Simulations drift between runs,
+                        frame rates change outcomes, and agents find shortcuts a human tester never would.
+                        The graders I build are designed around that:
+                    ul
+                        li Fixed time steps, seeded runs and tolerance bands instead of exact-value checks.
+                        li Repeated runs across seeds, so a lucky result does not pass.
+                        li Checks on how a goal was reached, not only whether it was reached.
+                        li Guards against common shortcuts: edited tests, changed time scales, disabled colliders, hard-coded answers.
+                        li Every grader validated against known-good and known-bad solutions before handover.
+
+                    h2 Why a game developer
+                    p.
+                        Most environment work today replicates business software. Games and physics need
+                        people who know how engines behave under the hood. I have shipped games across
+                        mobile, PC and console since 2014, lead Unity teams, teach game programming at
+                        Algebra Bernays University, and build procedural tools for roads, buildings and
+                        vegetation that generate large 3D worlds. My master's thesis was on agent-based
+                        game AI.
+
+                    h2 How an engagement works
+                    ul
+                        li A short call on the target capability, format and volume.
+                        li A pilot task or environment with its grader, reviewed by your team.
+                        li Agreed throughput, quality checks and documentation for the rest of the batch.
+                    p.
+                        Work is invoiced through Interactive Solutions, my Croatian company, with EU
+                        working hours and overlap with US mornings.
+
+        section(class="page-section")
+            div(class="section-inner")
+                +cta-band('Need game or physics environments for training or evals?', '/contact/', 'Get in Touch')
