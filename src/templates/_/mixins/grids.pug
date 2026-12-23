@@ -71,7 +71,7 @@ mixin work-grid()
                 slug: 'light-film',
                 featured: true,
                 kicker: 'Light Film / Blue Raven',
-                title: 'Official browser game & cross-device Unity platform',
+                title: 'Jurassic World Rebirth: A New Era & a cross-device Unity platform',
                 text: 'Built the official Jurassic World Rebirth: A New Era browser game from scratch in Phaser, alongside extensive Unity development on an unreleased cross-device multiplayer entertainment platform.',
                 proof: ['Unity', 'Phaser', 'PlayFab', 'Cross-device systems', 'Multiplayer platform'],
                 image: '/assets/images/work/light-film/_linked/jurassic-cover.jpg',
@@ -79,7 +79,7 @@ mixin work-grid()
                 sizes: '(min-width: 1024px) 640px, 92vw',
                 width: 1600,
                 height: 1000,
-                alt: 'Gameplay from Jurassic World Rebirth: A New Era, the browser game built in Phaser',
+                alt: 'Jurassic World Rebirth: A New Era browser game: a boat chasing a mosasaurus between islands',
                 link: '/work/light-film-blue-raven/',
                 linkText: 'Read the case study →',
             },
@@ -114,7 +114,7 @@ mixin work-grid()
                 linkText: 'Read the case study →',
             },
         ]
-    div(class="work-grid")
+    div(class="work-grid work-grid--pair")
         each item in workItems
             +work-card(item)
 
