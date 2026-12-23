@@ -5,7 +5,7 @@ mixin site-header({ home })
     //- targets are the full index pages on every page (including the homepage);
     //- homepage sections keep their own local CTAs. Active item derives from bodyId.
     -
-        const _navActiveMap = {about: 'about', work: 'work', 'case-light-film': 'work', 'case-hooked-on-math': 'work', 'case-my-dubrovnik': 'work', services: 'services', tools: 'tools', 'mesh-merge': 'tools', 'easy-house': 'tools', contact: 'contact', 'contact-success': 'contact'}
+        const _navActiveMap = {about: 'about', work: 'work', 'case-light-film': 'work', 'case-hooked-on-math': 'work', 'case-my-dubrovnik': 'work', services: 'services', 'ai-evaluation': 'ai-evaluation', tools: 'tools', 'mesh-merge': 'tools', 'easy-house': 'tools', contact: 'contact', 'contact-success': 'contact'}
         const _navActive = (typeof bodyId !== 'undefined' && _navActiveMap[bodyId]) ? _navActiveMap[bodyId] : null
     header(class="site-header" id="site-header")
         div(class="site-header-inner")
@@ -21,6 +21,7 @@ mixin site-header({ home })
 
             nav(class="site-nav" aria-label="Primary")
                 ul
+                    li: a(href="/ai-evaluation/" aria-current=(_navActive === 'ai-evaluation' ? 'page' : false)) AI Evaluation
                     li: a(href="/services/" aria-current=(_navActive === 'services' ? 'page' : false)) Services
                     li: a(href="/work/" aria-current=(_navActive === 'work' ? 'page' : false)) Work
                     li: a(href="/tools/" aria-current=(_navActive === 'tools' ? 'page' : false)) Unity Tools
@@ -122,6 +123,7 @@ mixin contact-form()
                 option I have an existing Unity project with problems
                 option I want to validate an idea with a prototype
                 option I need a complete game or interactive application
+                option I need game environments or graders for AI evaluation
                 option I need help with a Unity tool or plugin
                 option I am not sure yet
 
