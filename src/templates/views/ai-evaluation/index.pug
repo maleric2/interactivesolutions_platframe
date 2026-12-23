@@ -1,0 +1,129 @@
+extends ../../_/body
+
+block context
+    - bodyId = 'ai-evaluation';
+    - bodyClass = 'page';
+    - isHome = false;
+    - pageTitle = 'Game Environments & Automated Evaluation for AI Coding Agents | Interactive Solutions';
+    - pageDescription = 'Game and interactive-software environments, benchmark tasks, reference solutions and automated graders for teams that train and evaluate AI coding agents.';
+    - pageCanonical = 'https://interactivesolutions.hr/ai-evaluation/';
+    - pageSchema = {"@context": "https://schema.org", "@type": "Service", "name": "Game environments and automated evaluation for AI coding agents", "description": pageDescription, "url": pageCanonical, "provider": {"@type": "ProfessionalService", "name": "Interactive Solutions", "url": "https://interactivesolutions.hr/"}};
+    -
+        const evalServices = [
+            {
+                slug: 'greenfield-tasks',
+                title: 'Greenfield tasks',
+                text: 'A new game or interactive feature built from a written specification, with criteria that can be checked by a program.',
+                fit: 'Good fit: measuring whether an agent can build a working mechanic from a brief.',
+                examples: ['Starting state and runnable project', 'Task specification', 'Acceptance criteria', 'Reference solution'],
+                proof: 'Unity first; other engines on request',
+            },
+            {
+                slug: 'brownfield-tasks',
+                title: 'Brownfield tasks',
+                text: 'A realistic bug or feature request inside an existing project, the way game teams meet them in production.',
+                fit: 'Good fit: measuring whether an agent can work inside code it did not write.',
+                examples: ['Existing project and baseline', 'Reproducible bug or feature request', 'Reference fix', 'Regression checks'],
+                proof: 'Tasks drawn from 10+ years of production work',
+            },
+            {
+                slug: 'automated-graders',
+                title: 'Automated graders',
+                text: 'Programs that decide whether the game actually works: not whether the code compiles, but whether the mechanic behaves.',
+                fit: 'Good fit: gameplay and physics behaviour that unit tests alone cannot judge.',
+                examples: ['Collision and physics impact', 'Navigation and reachability', 'Numerical game state', 'Gameplay solvability', 'Structured scores with evidence'],
+                proof: 'Behaviour checks, not only unit tests',
+            },
+            {
+                slug: 'production-automation',
+                title: 'Production automation',
+                text: 'Pipelines that build, launch and check game projects automatically, send failures back for fixes and keep only what passes.',
+                fit: 'Good fit: task batches that must build and run the same way every time.',
+                examples: ['Automated builds and launches', 'Quality gates', 'Failure triage and revision loops'],
+                proof: 'CI and build tooling from production game teams',
+            },
+        ]
+
+block main
+
+    main(role="main" id="main")
+
+        section(class="page-hero")
+            div(class="page-hero-inner")
+                ul(class="breadcrumbs")
+                    li: a(href="/") Home
+                    li AI evaluation
+                h1 Game environments and automated evaluation for AI coding agents
+                p.
+                    Interactive Solutions helps AI teams turn game and interactive-software engineering
+                    into reproducible tasks, reference solutions and objective evaluation criteria.
+                    Work directly with Marko Alerić, a senior game engineer.
+
+        section(class="page-section")
+            div(class="section-inner")
+                div(class="section-heading")
+                    p(class="section-eyebrow") What you get
+                    h2(class="section-title") Tasks, graders and pipelines, delivered as runnable work
+                div(class="card-grid")
+                    each item in evalServices
+                        +service-card(item)
+
+        section(class="page-section page-section--editorial")
+            div(class="section-inner")
+                p(class="section-eyebrow") How a task is delivered
+                h2(class="section-title") From a starting project to a graded result
+                ol(class="step-flow")
+                    li(class="step-flow-item")
+                        strong Start project
+                        span A runnable game or scene in a known state.
+                    li(class="step-flow-item")
+                        strong Task spec
+                        span What to build or fix, and what counts as done.
+                    li(class="step-flow-item")
+                        strong Agent attempt
+                        span The agent works in an isolated copy.
+                    li(class="step-flow-item")
+                        strong Isolated grader
+                        span Checks run outside the agent's reach.
+                    li(class="step-flow-item")
+                        strong Report
+                        span Score, evidence and a QA review.
+
+                div(class="prose")
+                    h2 What makes a grader credible
+                    p.
+                        Games are a hard place for graders. Simulations drift between runs, frame rates
+                        change outcomes, and agents find shortcuts a human tester never would. Every
+                        grader is built around that.
+                    ul
+                        li Checked against known-good and deliberately broken solutions before handover.
+                        li Repeated runs, so a lucky result does not pass.
+                        li Explicit tolerances instead of exact-value checks.
+                        li Guards against shortcut solutions such as edited tests or disabled colliders.
+                        li Versioned reference solution and grader, so results stay comparable.
+
+                    h2 Why a game engineer
+                    p.
+                        Most evaluation work today copies business software. Games and physics need
+                        someone who knows how engines behave under the hood. I have shipped games across
+                        mobile, PC, web and consoles, led Unity teams, and teach game development at
+                        Algebra Bernays University.
+
+
+        section(class="page-section")
+            div(class="section-inner")
+                p(class="section-eyebrow") Engagement models
+                h2(class="section-title") Start small, then keep what works
+                div(class="card-grid")
+                    article(class="service-card")
+                        h3(class="card-title") Paid pilot
+                        p(class="card-text") A small, clearly scoped batch with written acceptance criteria and revision terms.
+                        p(class="service-card-fit") Good fit: a first project together.
+                    article(class="service-card")
+                        h3(class="card-title") Monthly capacity
+                        p(class="card-text") An ongoing B2B agreement with agreed scope, availability, delivery cadence and notice.
+                        p(class="service-card-fit") Good fit: a steady flow of tasks or environments.
+
+        section(class="page-section page-section--cinematic has-glow")
+            div(class="section-inner")
+                +cta-band('Need game environments or graders for your agents?', '/contact/', 'Discuss an Evaluation Project')

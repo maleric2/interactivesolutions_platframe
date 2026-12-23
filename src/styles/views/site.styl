@@ -282,6 +282,7 @@ summary:focus-visible,
     max-width: _w_prose
 
 .proof-strip
+    width: 100%
     padding: rem(28px) 0
     background: rgba(33, 64, 154, 0.16)
     border-top: 1px solid _c_line_soft
@@ -292,7 +293,7 @@ summary:focus-visible,
     grid-template-columns: repeat(2, 1fr)
     gap: rem(22px) rem(24px)
     width: 100%
-    max-width: _w_content
+    max-width: _w_wide
     margin: 0 auto
     padding: 0 _pad_x
     +min(2)
@@ -1865,3 +1866,84 @@ a.demo-launch
 
 .prose--wide
     max-width: none
+
+//- numbered delivery steps (AI evaluation page)
+.step-flow
+    display: grid
+    grid-template-columns: 1fr
+    gap: rem(14px)
+    margin: rem(28px) 0 rem(48px)
+    padding: 0
+    list-style: none
+    counter-reset: step
+    +min(1)
+        grid-template-columns: repeat(5, 1fr)
+
+.step-flow-item
+    display: flex
+    flex-direction: column
+    gap: rem(6px)
+    padding: rem(20px)
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.02))
+    border: 1px solid _c_line
+    border-radius: _r_lg
+    counter-increment: step
+    &::before
+        content: counter(step, decimal-leading-zero)
+        color: _c_accent_pale
+        font-size: rem(13px)
+        font-weight: 700
+        letter-spacing: .08em
+    strong
+        color: #fff
+        font-size: rem(16px)
+    span
+        color: _c_text_soft
+        font-size: rem(14px)
+        line-height: 1.55
+
+.card-grid--three
+    +min(1)
+        grid-template-columns: repeat(3, 1fr)
+
+//- homepage: two ways in (AI teams / game studios)
+.pathway-card
+    padding: rem(38px)
+    .card-kicker
+        margin-bottom: rem(10px)
+    .card-title
+        font-size: rem(26px)
+    .example-list
+        margin-bottom: rem(22px)
+    .card-proof
+        margin-top: auto
+    .card-link
+        margin-top: rem(20px)
+
+//- portrait game captures, side by side (case studies)
+.phone-row
+    display: grid
+    grid-template-columns: repeat(2, 1fr)
+    gap: rem(18px)
+    margin: rem(12px) 0 0
+    +min(1)
+        grid-template-columns: repeat(3, 1fr)
+        gap: rem(28px)
+    figure
+        margin: 0
+        img
+            display: block
+            width: 100%
+            height: auto
+            border: 1px solid _c_line_soft
+            border-radius: _r_lg
+        figcaption
+            margin-top: rem(12px)
+            color: _c_text_muted
+            font-size: rem(13px)
+            line-height: 1.55
+
+//- featured card plus two: the lower row splits in half
+.work-grid--pair
+    +min(2)
+        grid-template-columns: repeat(2, 1fr)
