@@ -9,3 +9,6 @@
 /go/meowcuts-ig  https://play.google.com/store/apps/details?id=com.maleric.MeowCuts&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dshorts 302
 /go/meowcuts-fb  https://play.google.com/store/apps/details?id=com.maleric.MeowCuts&referrer=utm_source%3Dfacebook%26utm_medium%3Dbio%26utm_campaign%3Dshorts 302
 /go/meowcuts-ad  https://play.google.com/store/apps/details?id=com.maleric.MeowCuts&referrer=utm_source%3Dmeta%26utm_medium%3Dpaid%26utm_campaign%3Dtest 302
+
+# The old CV PDF was retired; send old links to the contact page.
+/assets/images/global/_linked/_verbatim/CV_Marko_Aleric_EN.pdf /contact/ 301
